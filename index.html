@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Every Good Work Ministries — A nonprofit committed to meeting real needs through practical service, genuine relationships, and strong community partnerships.">
+  <meta name="theme-color" content="#C4622D">
+  <title>Every Good Work Ministries — Community Changing Project</title>
+
+  <!-- Admin contact: garrett@everygoodworkministries.org -->
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════════════════
+       NAVIGATION — Frosted glass, Mercury-style
+       ═══════════════════════════════════════════════════════ -->
+  <nav class="nav" id="nav" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo" aria-label="Every Good Work — Home">
+        <img src="images/logo.png" alt="Every Good Work Logo" id="nav-logo-img" onerror="this.style.display='none'; document.getElementById('nav-wordmark').style.display='inline';">
+        <span class="nav-logo-text" id="nav-wordmark" style="display:none;">Every Good Work<span class="nav-logo-dot"></span></span>
+      </a>
+      <ul class="nav-links" id="nav-links" role="list"></ul>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════════════════════════
+       HERO — Full viewport, centered, massive type
+       ═══════════════════════════════════════════════════════ -->
+  <section class="hero" id="hero">
+    <div class="hero-bg" id="hero-bg"></div>
+    <div class="hero-content">
+      <h1 id="hero-title" class="anim"></h1>
+      <p class="hero-subtitle anim" id="hero-subtitle"></p>
+      <p class="hero-body anim" id="hero-body"></p>
+      <a href="#partner" class="btn btn-primary anim" id="hero-btn"></a>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════
+       MISSION — Pull-quote + reading column + photo
+       ═══════════════════════════════════════════════════════ -->
+  <section class="section" id="mission">
+    <div class="container">
+      <div class="mission-layout">
+        <div class="mission-text">
+          <h2 class="anim-left" id="mission-heading"></h2>
+          <p class="mission-pullquote anim-left" id="mission-pullquote"></p>
+          <div class="anim-left" id="mission-body"></div>
+        </div>
+        <div class="mission-image anim-right" id="mission-image"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════
+       PROJECTS — Visual photo stream gallery
+       ═══════════════════════════════════════════════════════ -->
+  <section class="section section-alt" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="anim" id="projects-heading"></h2>
+        <span class="gold-line anim"></span>
+      </div>
+      <div class="projects-grid" id="projects-grid"></div>
+      <p class="projects-note anim" id="projects-note"></p>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════
+       GIVE / FINANCIAL SUPPORT
+       ═══════════════════════════════════════════════════════ -->
+  <section class="section" id="give">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="anim" id="give-heading"></h2>
+        <span class="gold-line anim"></span>
+      </div>
+      <div class="give-content anim" id="give-body"></div>
+      <h3 class="anim" style="text-align:center; margin-bottom:40px;">What Your Gift Does</h3>
+      <div class="impact-grid" id="impact-grid"></div>
+      <div class="give-status anim" id="give-status"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════
+       PARTNER WITH US
+       ═══════════════════════════════════════════════════════ -->
+  <section class="section section-alt" id="partner">
+    <div class="container">
+      <div class="partner-layout">
+        <div class="partner-text">
+          <h2 class="anim-left" id="partner-heading"></h2>
+          <div class="anim-left" id="partner-body" style="margin-top:28px;"></div>
+          <a href="" class="btn btn-primary anim-left" id="partner-btn" target="_blank" rel="noopener noreferrer"></a>
+        </div>
+        <div class="partner-image anim-right" id="partner-image"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════
+       CONTACT
+       ═══════════════════════════════════════════════════════ -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="anim" id="contact-heading"></h2>
+        <span class="gold-line anim"></span>
+        <p class="anim" id="contact-subtext"></p>
+      </div>
+      <div class="contact-layout anim">
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="form-group">
+            <label for="contact-name">Name</label>
+            <input type="text" id="contact-name" name="name" required autocomplete="name">
+            <span class="form-error" id="error-name">Please enter your name.</span>
+          </div>
+          <div class="form-group">
+            <label for="contact-email">Email</label>
+            <input type="email" id="contact-email" name="email" required autocomplete="email">
+            <span class="form-error" id="error-email">Please enter a valid email address.</span>
+          </div>
+          <div class="form-group">
+            <label for="contact-message">Message</label>
+            <textarea id="contact-message" name="message" required></textarea>
+            <span class="form-error" id="error-message">Please enter a message.</span>
+          </div>
+          <button type="submit" class="btn btn-primary" id="contact-submit">Send</button>
+        </form>
+        <div class="form-success" id="contact-success"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════
+       FOOTER
+       ═══════════════════════════════════════════════════════ -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand" id="footer-brand"></div>
+        <div class="footer-tagline" id="footer-tagline"></div>
+        <div class="footer-links" id="footer-links"></div>
+        <div class="footer-copyright" id="footer-copyright"></div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══════════════════════════════════════════════════════
+       LIGHTBOX (Project gallery slideshow)
+       ═══════════════════════════════════════════════════════ -->
+  <div class="lightbox-overlay" id="lightbox" role="dialog" aria-modal="true" aria-label="Project gallery">
+    <div class="lightbox-content">
+      <button class="lightbox-close" id="lightbox-close" aria-label="Close gallery">&times;</button>
+      <button class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Previous photo">&#8592;</button>
+      <button class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Next photo">&#8594;</button>
+      <div class="lightbox-image-wrap" id="lightbox-image"></div>
+      <div class="lightbox-caption">
+        <h3 id="lightbox-title"></h3>
+        <p id="lightbox-story"></p>
+      </div>
+      <div class="lightbox-dots" id="lightbox-dots"></div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════════════
+       SCRIPTS
+       ═══════════════════════════════════════════════════════ -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="js/content.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
